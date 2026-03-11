@@ -43,8 +43,7 @@
     ],
     "experiments": {
       "typedRoutes": true,
-      "reactCompiler": true,
-      "tsConfigPaths": true
+      "reactCompiler": true
     },
     "extra": {
       "router": {},
